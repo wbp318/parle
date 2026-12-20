@@ -15,6 +15,31 @@
     { title: "Tú stays in questions", body: "Dominicans often keep the pronoun in questions (\u00bfC\u00f3mo t\u00fa est\u00e1s?) where other dialects drop it." },
     { title: "Words that differ", body: "guagua (bus), habichuelas (beans), funda (bag), zafac\u00f3n (trash can), chin (a little), and colmado (corner store) are classic Dominican choices." }
   ],
+  dialogues: [
+    { id: "colmado", title: "At the colmado", setting: "You stop at a corner store in Santo Domingo.", turns: [
+      { who: "them", t: "Dime a ver, ¿qué tú necesitas?", en: "What's up, what do you need?" },
+      { choices: [
+        { t: "Buen día. Quiero un jugo de chinola.", en: "Good day. I want a passion fruit juice.", ok: true },
+        { t: "Dios te bendiga.", en: "God bless you.", why: "That's a warm goodbye, not an order." },
+        { t: "¿Dónde queda la guagua?", en: "Where is the bus?", why: "You'd be asking directions at a store, not answering the question." } ] },
+      { who: "them", t: "¿Algo más?", en: "Anything else?" },
+      { choices: [
+        { t: "Sí, una funda, por favor.", en: "Yes, a bag, please.", ok: true },
+        { t: "Mucho gusto.", en: "Nice to meet you.", why: "That's an introduction phrase." },
+        { t: "El zafacón, la bandera.", en: "The trash can, the national plate.", why: "That's a pile of words, not an answer." } ] },
+      { who: "player-hint", t: "", en: "Now you want to pay." },
+      { choices: [
+        { t: "¿Cuánto es?", en: "How much is it?", ok: true },
+        { t: "Está caro.", en: "It's expensive.", why: "You haven't heard the price yet." },
+        { t: "Con permiso.", en: "Excuse me.", why: "That doesn't ask the price." } ] },
+      { who: "them", t: "Cien pesos.", en: "A hundred pesos." },
+      { who: "player-hint", t: "", en: "You hand over the money. Say thanks and goodbye." },
+      { choices: [
+        { t: "Gracias. Nos vemos.", en: "Thanks. See you.", ok: true },
+        { t: "Perdón, ¿mande?", en: "Pardon? (Mexican style)", why: "¿Mande? is a Mexican habit. It isn't the usual way to say goodbye or ask for repeats in the Dominican Republic." },
+        { t: "A la orden.", en: "You're welcome / at your service.", why: "That's what the seller says to you, not what the customer says." } ] }
+    ]}
+  ],
   units: [
     { id: "greetings", title: "Greetings & courtesy", blurb: "How Dominicans say hello and goodbye.", items: [
       { id: "hola", en: "Hello", t: "Hola" },

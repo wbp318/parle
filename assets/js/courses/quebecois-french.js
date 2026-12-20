@@ -15,6 +15,25 @@
     { title: "Spoken shortcuts", body: "Expect pis for puis (and then), chu for je suis, and the question tag -tu (Tu viens-tu? = Are you coming?). Written French avoids these." },
     { title: "Anglicisms and local words", body: "Quebec favours French equivalents for English tech words (courriel for email, fin de semaine for weekend), plus its own words like char, dépanneur and magasiner." }
   ],
+  dialogues: [
+    { id: "depanneur", title: "At the dépanneur", setting: "You stop at a corner store in Montréal.", turns: [
+      { who: "them", t: "Bonjour! Je peux vous aider?", en: "Hello! Can I help you?" },
+      { choices: [
+        { t: "Bonjour! Une liqueur, s'il vous plaît.", en: "Hello! A soft drink, please.", ok: true },
+        { t: "Bienvenue.", en: "You're welcome.", why: "Bienvenue answers a thank-you. Nothing has been thanked yet." },
+        { t: "Où est le métro?", en: "Where is the subway?", why: "That doesn't answer what the clerk asked." } ] },
+      { who: "them", t: "Voilà. C'est tout?", en: "Here you go. Is that all?" },
+      { choices: [
+        { t: "Oui, c'est tout. Merci!", en: "Yes, that's all. Thanks!", ok: true },
+        { t: "Pas de problème, à gauche.", en: "No problem, to the left.", why: "Directions don't fit here." },
+        { t: "Non, c'est le fun.", en: "No, it's fun.", why: "C'est le fun means \u201cit's fun,\u201d which doesn't answer the question." } ] },
+      { who: "them", t: "Merci beaucoup! Bonne fin de semaine!", en: "Thanks a lot! Have a good weekend!" },
+      { choices: [
+        { t: "Bienvenue! À la prochaine!", en: "You're welcome! See you next time!", ok: true },
+        { t: "Hasta luego!", en: "See you later! (in Spanish)", why: "That's Spanish, not French." },
+        { t: "Enchanté!", en: "Nice to meet you!", why: "That's for introductions, not goodbyes." } ] }
+    ]}
+  ],
   units: [
     { id: "greetings", title: "Greetings & courtesy", blurb: "Everyday politeness in Quebec.", items: [
       { id: "bonjour", en: "Hello / good day", t: "Bonjour" },

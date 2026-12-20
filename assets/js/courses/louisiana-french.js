@@ -15,6 +15,30 @@
     { title: "Features to listen for", body: "Look for nous-autres and vous-autres as pronouns, asteur (now), icitte (here), and the \u201cbe after doing\u201d pattern (je suis après manger = I'm eating)." },
     { title: "How to help", body: "The best way to improve this course is recordings and review from fluent speakers. Reference works to consult include the Dictionary of Louisiana French (Valdman, ed., 2010) and the Council for the Development of French in Louisiana (CODOFIL)." }
   ],
+  dialogues: [
+    { id: "chez-mamere", title: "Evening at a family gathering", setting: "A friend's grandmother greets you at a Louisiana gathering.", turns: [
+      { who: "them", t: "Bonsoir, cher! Comment ça va?", en: "Good evening, dear! How are you?" },
+      { choices: [
+        { t: "Ça va bien, merci bien. Et toi?", en: "I'm doing well, thank you. And you?", ok: true },
+        { t: "Bonne nuit.", en: "Good night.", why: "You've only just arrived." },
+        { t: "Le maringouin.", en: "The mosquito.", why: "That's a word, not a reply." } ] },
+      { who: "them", t: "Viens manger! J'ai fait du gombo.", en: "Come eat! I made gumbo." },
+      { choices: [
+        { t: "Merci bien! J'ai faim.", en: "Thank you! I'm hungry.", ok: true },
+        { t: "Laissez les bons temps rouler.", en: "Let the good times roll.", why: "It's a toast, not a reply to being offered food." },
+        { t: "Où est la pirogue?", en: "Where is the boat?", why: "This is a kitchen, not a bayou." } ] },
+      { who: "them", t: "Qu'est-ce que tu fais, asteur?", en: "What are you doing now?" },
+      { choices: [
+        { t: "Je suis après manger!", en: "I'm eating!", ok: true },
+        { t: "Je suis après le bayou.", en: "I'm after the bayou.", why: "Je suis après + a verb means \u201cI'm in the middle of doing it.\u201d It doesn't go with a noun like this." },
+        { t: "Bonne nuit.", en: "Good night.", why: "That ends the conversation." } ] },
+      { who: "them", t: "Après, on va au fais do-do!", en: "Afterward, we're going to the dance party!" },
+      { choices: [
+        { t: "Laissez les bons temps rouler!", en: "Let the good times roll!", ok: true },
+        { t: "Je suis après maringouin.", en: "I'm after mosquito.", why: "That mixes the pattern with a noun." },
+        { t: "À bientôt, merci bien.", en: "See you soon, thank you.", why: "That's a goodbye, but the party is just starting." } ] }
+    ]}
+  ],
   units: [
     { id: "greetings", title: "Greetings & courtesy", blurb: "Warm, simple phrases.", items: [
       { id: "bonjour", en: "Hello / good day", t: "Bonjour" },

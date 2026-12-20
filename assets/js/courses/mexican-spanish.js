@@ -14,6 +14,30 @@
     { title: "Diminutives everywhere", body: "Adding -ito/-ita softens or warms a word: ahorita, un momentito, un cafecito. It is friendly, not childish." },
     { title: "Words that differ from other dialects", body: "popote (straw), camión (bus), platicar (to chat), chamarra (jacket), and ¿Mande? (a polite \u201cpardon?\u201d) are very Mexican. Other regions use different words for these." }
   ],
+  dialogues: [
+    { id: "taqueria", title: "At the taquería", setting: "You order dinner at a taco stand in Mexico.", turns: [
+      { who: "them", t: "Buenas tardes. ¿Qué le sirvo?", en: "Good afternoon. What can I get you?" },
+      { choices: [
+        { t: "Quisiera tres tacos, por favor.", en: "I'd like three tacos, please.", ok: true },
+        { t: "¿Dónde está el baño?", en: "Where is the bathroom?", why: "That's a useful question, but it doesn't answer what the server asked." },
+        { t: "Hasta luego.", en: "See you later.", why: "That's a goodbye. You haven't ordered yet." } ] },
+      { who: "them", t: "¿Con todo?", en: "With everything? (onion, cilantro, etc.)" },
+      { choices: [
+        { t: "Sí, con todo, pero sin chile.", en: "Yes, with everything, but no chili.", ok: true },
+        { t: "De nada.", en: "You're welcome.", why: "De nada answers a thank-you, not a question." },
+        { t: "Con permiso.", en: "Excuse me (to pass by).", why: "That's for squeezing past someone." } ] },
+      { who: "them", t: "¿Algo de tomar?", en: "Something to drink?" },
+      { choices: [
+        { t: "Un agua fresca, por favor.", en: "A fruit water, please.", ok: true },
+        { t: "Un boleto, por favor.", en: "A ticket, please.", why: "A boleto is a ticket, not a drink." },
+        { t: "A la derecha.", en: "To the right.", why: "That's a direction." } ] },
+      { who: "them", t: "¿Algo más?", en: "Anything else?" },
+      { choices: [
+        { t: "La cuenta, por favor.", en: "The check, please.", ok: true },
+        { t: "Platicar.", en: "To chat.", why: "That's the verb \u201cto chat,\u201d not a reply." },
+        { t: "¡Órale, el camión!", en: "Wow, the bus!", why: "That doesn't answer the question." } ] }
+    ]}
+  ],
   units: [
     { id: "greetings", title: "Greetings & courtesy", blurb: "First words for meeting people politely.", items: [
       { id: "hola", en: "Hello", t: "Hola" },

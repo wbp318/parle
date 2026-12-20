@@ -36,3 +36,7 @@ Each course is one file in `assets/js/courses/`. Every course has a `tier` (`dra
 1. Native-speaker review and recordings, Louisiana French first
 2. More units and conversation scenes per course
 3. Louisiana Creole track
+
+## License
+
+MIT. See [LICENSE](LICENSE).
